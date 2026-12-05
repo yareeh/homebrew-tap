@@ -5,21 +5,21 @@
 class GoodreadsCli < Formula
   desc "CLI for Goodreads with browser automation for login and shelf operations"
   homepage "https://github.com/yareeh/goodreads-cli"
-  version "1.10.0"
+  version "1.11.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/yareeh/goodreads-cli/releases/download/v1.10.0/goodreads-cli_darwin_amd64.tar.gz"
-      sha256 "832ccf1edd9b8ae3494cc89a2d3b5d7bc4eb8bd1bf13e7787cae36f49b78ce7c"
+      url "https://github.com/yareeh/goodreads-cli/releases/download/v1.11.0/goodreads-cli_darwin_amd64.tar.gz"
+      sha256 "13b596be5c4f73df238c00dedfc24323ee2a2f8786d4b68c79f6a26caa45a071"
 
       define_method(:install) do
         bin.install "goodreads-cli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/yareeh/goodreads-cli/releases/download/v1.10.0/goodreads-cli_darwin_arm64.tar.gz"
-      sha256 "bbe7612667bc0249612dd87f7aff02bb237de7022d165fa4b0225ae206a5ac2d"
+      url "https://github.com/yareeh/goodreads-cli/releases/download/v1.11.0/goodreads-cli_darwin_arm64.tar.gz"
+      sha256 "67ec712bdcae35766de9949657acdd7dff260e0bd9b501efa1e8b1afb47b8717"
 
       define_method(:install) do
         bin.install "goodreads-cli"
@@ -29,15 +29,15 @@ class GoodreadsCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yareeh/goodreads-cli/releases/download/v1.10.0/goodreads-cli_linux_amd64.tar.gz"
-      sha256 "fe526c174aeb18aba91ad682050246ef09dbb24096a9fa64d2287f1f3f9aa787"
+      url "https://github.com/yareeh/goodreads-cli/releases/download/v1.11.0/goodreads-cli_linux_amd64.tar.gz"
+      sha256 "f15e6694e433f6010f9942284e60872f270084fdd0dd9e1b54fa896ba703d880"
       define_method(:install) do
         bin.install "goodreads-cli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yareeh/goodreads-cli/releases/download/v1.10.0/goodreads-cli_linux_arm64.tar.gz"
-      sha256 "c7ad8e3ebc899ce152d279f14d293e7b76824f37b8a4adc18d2f8fb30a083191"
+      url "https://github.com/yareeh/goodreads-cli/releases/download/v1.11.0/goodreads-cli_linux_arm64.tar.gz"
+      sha256 "560652be6d59f25e49cfce68e7d4587f565656d8cfe8a42466e8482f5fed7bae"
       define_method(:install) do
         bin.install "goodreads-cli"
       end
