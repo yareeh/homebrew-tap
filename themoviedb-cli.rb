@@ -5,21 +5,21 @@
 class ThemoviedbCli < Formula
   desc "CLI for The Movie Database (TMDB), designed for agentic use with AI assistants"
   homepage "https://github.com/yareeh/themoviedb-cli"
-  version "1.4.1"
+  version "1.4.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/yareeh/themoviedb-cli/releases/download/v1.4.1/themoviedb-cli_darwin_amd64.tar.gz"
-      sha256 "4007251ecc503f7dee49d08454c232b9eef6889e676166a9520355d9986a8b2b"
+      url "https://github.com/yareeh/themoviedb-cli/releases/download/v1.4.2/themoviedb-cli_darwin_amd64.tar.gz"
+      sha256 "ba9d62f1e0cad7d37e3f8ec21bb6dceef6b63b4710e7913e86c86dbab30f0ad3"
 
       define_method(:install) do
         bin.install "themoviedb-cli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/yareeh/themoviedb-cli/releases/download/v1.4.1/themoviedb-cli_darwin_arm64.tar.gz"
-      sha256 "8f6841e41c170e6aaa1dc1473a9708ab079db4a8f68c48817eafc2c9b090dfee"
+      url "https://github.com/yareeh/themoviedb-cli/releases/download/v1.4.2/themoviedb-cli_darwin_arm64.tar.gz"
+      sha256 "6367732d1c4be00d8fde45df318213ec6f630c9bfd591293e6c0877fbe2603c0"
 
       define_method(:install) do
         bin.install "themoviedb-cli"
@@ -29,15 +29,15 @@ class ThemoviedbCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yareeh/themoviedb-cli/releases/download/v1.4.1/themoviedb-cli_linux_amd64.tar.gz"
-      sha256 "a9eba9f34646207ab11e358e037d9e70b5c7263e94773342e62fcbde1506ec91"
+      url "https://github.com/yareeh/themoviedb-cli/releases/download/v1.4.2/themoviedb-cli_linux_amd64.tar.gz"
+      sha256 "9538071362adf2b72e1f699bd7a3238da3ba5406b4defec4784d113e538769fb"
       define_method(:install) do
         bin.install "themoviedb-cli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yareeh/themoviedb-cli/releases/download/v1.4.1/themoviedb-cli_linux_arm64.tar.gz"
-      sha256 "fa4c43347bf735896a39a4cdff386a90a732b3ff313458be785db7655cedca58"
+      url "https://github.com/yareeh/themoviedb-cli/releases/download/v1.4.2/themoviedb-cli_linux_arm64.tar.gz"
+      sha256 "9932819c408257a934140d3ff3cd99e849e1539317919ce390b4101664052c5f"
       define_method(:install) do
         bin.install "themoviedb-cli"
       end
